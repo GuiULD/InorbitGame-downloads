@@ -1,14 +1,14 @@
 {
-  "versionCode": 115,
-  "versionName": "0.4.15",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.15/InOrbit.apk",
-  "sha256": "6e029af9230d5b6b34b85ee4cd51c9b00c7ab2a0d27b55880b565b0acb0162d2",
+  "versionCode": 117,
+  "versionName": "0.4.17",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.17/InOrbit.apk",
+  "sha256": "b4122d4466994a54d89cd8a1370e2ef6962f87ad65f6dbb8e7d2294eab309f05",
   "notes": [
-    "Decole com a sua nave",
-    "Mapa com a linha do voo",
-    "Faça órbita e vá à Lua",
-    "Viaje a outros planetas",
-    "Ejete: a nave continua",
-    "Ar da nave e do traje"
+    "Jogue com até 3 amigos",
+    "PC e celular juntos",
+    "Entre com um código",
+    "Ou pelo mesmo Wi-Fi",
+    "Voem juntos no espaço",
+    "Cada um com o seu save"
   ]
 }
