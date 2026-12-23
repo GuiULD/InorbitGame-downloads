@@ -1,12 +1,12 @@
 {
-  "versionCode": 110,
-  "versionName": "0.4.10",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.10/InOrbit-Instalador.msi",
-  "sha256": "77eb6d1577b70cc3d768660dcd8305948daec380af5a1745b2dc07f199b08ef3",
+  "versionCode": 111,
+  "versionName": "0.4.11",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.11/InOrbit-Instalador.msi",
+  "sha256": "9b1b232b615b758278dcf1bc11f377cdeb38b03067d692697646fd6dd862cc75",
   "notes": [
-    "O dia agora vira noite, com entardecer, lua e estrelas",
-    "Chuva de dia e de noite, em qualquer região",
-    "Aurora boreal",
-    "A luz do mapa acompanha o céu"
+    "Oficina: monte sua nave do seu jeito, peça por peça",
+    "Recursos para coletar em todas as regiões do mapa",
+    "Três trajes de astronauta, com tempos de oxigênio diferentes",
+    "Sons novos: chuva, pradaria, pinheiros, agachar e coletar"
   ]
 }
