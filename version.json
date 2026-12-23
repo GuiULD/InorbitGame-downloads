@@ -1,10 +1,14 @@
 {
-  "versionCode": 107,
-  "versionName": "0.4.7",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.7/InOrbit-Instalador.msi",
-  "sha256": "b4c78034539759ed20040baf353859da53a55f8327391ece3c96a0b79bcb1cf8",
+  "versionCode": 108,
+  "versionName": "0.4.8",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.8/InOrbit-Instalador.msi",
+  "sha256": "53c544113939473cf57c5a4a3bf55be90169eef5c420ab17dfcadcc37d894704",
   "notes": [
-    "In orbit agora no PC e no celular",
-    "Arraste a lista de saves para rolar"
+    "A fase do jogo chegou: explore o mapa",
+    "Cinco regiões, da pradaria ao vale de gelo",
+    "Ande, corra, pule e agache",
+    "Botões na tela para jogar no celular",
+    "Sons de passos e do ambiente",
+    "Pausa com opção de salvar e sair"
   ]
 }
