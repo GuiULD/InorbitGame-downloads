@@ -1,10 +1,14 @@
 {
-  "versionCode": 113,
-  "versionName": "0.4.13",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.13/InOrbit-Instalador.msi",
-  "sha256": "32892d3593402b968e506894d4e4d41d7abea88fc82dc36aa8e56e543632b856",
+  "versionCode": 115,
+  "versionName": "0.4.15",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.15/InOrbit-Instalador.msi",
+  "sha256": "3f7620fdb1cf0be63d4ef70a45dc817e9d34f22d6acdb40944af657c39925948",
   "notes": [
-    "O personagem agora aparece vestido com o traje",
-    "Os três trajes têm todas as animações: andar, correr, pular e agachar"
+    "Decole com a sua nave",
+    "Mapa com a linha do voo",
+    "Faça órbita e vá à Lua",
+    "Viaje a outros planetas",
+    "Ejete: a nave continua",
+    "Ar da nave e do traje"
   ]
 }
