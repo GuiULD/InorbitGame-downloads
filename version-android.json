@@ -1,10 +1,12 @@
 {
-  "versionCode": 109,
-  "versionName": "0.4.9",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.9/InOrbit.apk",
-  "sha256": "d4697301929b6a722ef2f4f42fceae9bf9ab4669ad8c9c2d6474702b699c874f",
+  "versionCode": 110,
+  "versionName": "0.4.10",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.10/InOrbit.apk",
+  "sha256": "f40cdc27995a2b31b9e3eb43afba0433f8c260d22f0695c4938e779b3105f820",
   "notes": [
-    "Agora o personagem também anda agachado",
-    "Som novo no pulo"
+    "O dia agora vira noite, com entardecer, lua e estrelas",
+    "Chuva de dia e de noite, em qualquer região",
+    "Aurora boreal",
+    "A luz do mapa acompanha o céu"
   ]
 }
