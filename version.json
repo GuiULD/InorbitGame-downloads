@@ -1,11 +1,11 @@
 {
-  "versionCode": 104,
-  "versionName": "0.3.4",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.3.4/InOrbit-Instalador.msi",
-  "sha256": "0e2113afed5d90bddfbe2826d3dee4947e782945357ff3f18d555da4aa357ab9",
+  "versionCode": 105,
+  "versionName": "0.3.5",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.3.5/InOrbit-Instalador.msi",
+  "sha256": "c6325a988ff502ebdd965becf808fab472194a3d0a8c76228e8114b419fc30ff",
   "notes": [
-    "Atualizações automáticas ativadas",
-    "Agora o jogo é para PC",
-    "Tela cheia com F11, mouse e teclado"
+    "Iniciar abre a aba de jogar",
+    "Carregar mostra seus saves",
+    "Novo play começa um jogo do zero"
   ]
 }
