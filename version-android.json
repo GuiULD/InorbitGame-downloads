@@ -1,10 +1,14 @@
 {
-  "versionCode": 107,
-  "versionName": "0.4.7",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.7/InOrbit.apk",
-  "sha256": "faf6fa1852b8803125e9a911492d58b77b1c8eba1532ba32c7b7e8f0b28fd6f4",
+  "versionCode": 108,
+  "versionName": "0.4.8",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.8/InOrbit.apk",
+  "sha256": "30e4c321a564904d8a932c8619dba42a1d5c3a91ac695d10520878edee59532c",
   "notes": [
-    "In orbit agora no PC e no celular",
-    "Arraste a lista de saves para rolar"
+    "A fase do jogo chegou: explore o mapa",
+    "Cinco regiões, da pradaria ao vale de gelo",
+    "Ande, corra, pule e agache",
+    "Botões na tela para jogar no celular",
+    "Sons de passos e do ambiente",
+    "Pausa com opção de salvar e sair"
   ]
 }
