@@ -1,11 +1,10 @@
 {
-  "versionCode": 112,
-  "versionName": "0.4.12",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.12/InOrbit.apk",
-  "sha256": "27ff0a876b247e96db0ed531f53a40a70cf0e995b9e47f7633fbacd657451955",
+  "versionCode": 113,
+  "versionName": "0.4.13",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.13/InOrbit.apk",
+  "sha256": "48f541d95681fb8b2ca094b3b83dd7f565a16b1736e8b6a1987326d0ba57f0ca",
   "notes": [
-    "Peças da nave com desenho novo",
-    "As asas agora encostam no corpo da nave",
-    "O bico pode ficar em cima do paraquedas"
+    "O personagem agora aparece vestido com o traje",
+    "Os três trajes têm todas as animações: andar, correr, pular e agachar"
   ]
 }
