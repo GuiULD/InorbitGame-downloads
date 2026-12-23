@@ -1,11 +1,10 @@
 {
-  "versionCode": 106,
-  "versionName": "0.3.6",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.3.6/InOrbit-Instalador.msi",
-  "sha256": "8d731318089a88bd3cfb1cd077012b76ab3e69a3679be79ad2c28e0de60be8e3",
+  "versionCode": 107,
+  "versionName": "0.4.7",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.7/InOrbit-Instalador.msi",
+  "sha256": "b4c78034539759ed20040baf353859da53a55f8327391ece3c96a0b79bcb1cf8",
   "notes": [
-    "Músicas e efeitos sonoros",
-    "Botão COM SOM ou SEM SOM (tecla M)",
-    "Excluir saves pela lixeira ao lado"
+    "In orbit agora no PC e no celular",
+    "Arraste a lista de saves para rolar"
   ]
 }
