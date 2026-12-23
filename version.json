@@ -1,12 +1,11 @@
 {
-  "versionCode": 111,
-  "versionName": "0.4.11",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.11/InOrbit-Instalador.msi",
-  "sha256": "9b1b232b615b758278dcf1bc11f377cdeb38b03067d692697646fd6dd862cc75",
+  "versionCode": 112,
+  "versionName": "0.4.12",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.12/InOrbit-Instalador.msi",
+  "sha256": "cdfbd8b1c7a993a2587ce8c59fbbd8b796a7c50afe96676418fee40d70e12afd",
   "notes": [
-    "Oficina: monte sua nave do seu jeito, peça por peça",
-    "Recursos para coletar em todas as regiões do mapa",
-    "Três trajes de astronauta, com tempos de oxigênio diferentes",
-    "Sons novos: chuva, pradaria, pinheiros, agachar e coletar"
+    "Peças da nave com desenho novo",
+    "As asas agora encostam no corpo da nave",
+    "O bico pode ficar em cima do paraquedas"
   ]
 }
