@@ -1,14 +1,14 @@
 {
-  "versionCode": 115,
-  "versionName": "0.4.15",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.15/InOrbit-Instalador.msi",
-  "sha256": "3f7620fdb1cf0be63d4ef70a45dc817e9d34f22d6acdb40944af657c39925948",
+  "versionCode": 117,
+  "versionName": "0.4.17",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.17/InOrbit-Instalador.msi",
+  "sha256": "da80a0913078dd1ae42aa1a0bba60b94836b56a1c948b5010f4785ad4b8bedd3",
   "notes": [
-    "Decole com a sua nave",
-    "Mapa com a linha do voo",
-    "Faça órbita e vá à Lua",
-    "Viaje a outros planetas",
-    "Ejete: a nave continua",
-    "Ar da nave e do traje"
+    "Jogue com até 3 amigos",
+    "PC e celular juntos",
+    "Entre com um código",
+    "Ou pelo mesmo Wi-Fi",
+    "Voem juntos no espaço",
+    "Cada um com o seu save"
   ]
 }
