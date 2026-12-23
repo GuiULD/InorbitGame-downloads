@@ -1,14 +1,10 @@
 {
-  "versionCode": 108,
-  "versionName": "0.4.8",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.8/InOrbit-Instalador.msi",
-  "sha256": "53c544113939473cf57c5a4a3bf55be90169eef5c420ab17dfcadcc37d894704",
+  "versionCode": 109,
+  "versionName": "0.4.9",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.9/InOrbit-Instalador.msi",
+  "sha256": "2e7acf8da1f4bb992c6f994ee1d8b6603bb9b35ce14e41b8ce18346333717171",
   "notes": [
-    "A fase do jogo chegou: explore o mapa",
-    "Cinco regiões, da pradaria ao vale de gelo",
-    "Ande, corra, pule e agache",
-    "Botões na tela para jogar no celular",
-    "Sons de passos e do ambiente",
-    "Pausa com opção de salvar e sair"
+    "Agora o personagem também anda agachado",
+    "Som novo no pulo"
   ]
 }
