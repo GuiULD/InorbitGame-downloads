@@ -1,12 +1,11 @@
 {
-  "versionCode": 111,
-  "versionName": "0.4.11",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.11/InOrbit.apk",
-  "sha256": "6cdaee4b5b62ad7ab1ebf749ddfb6c141669b7db3ab5ac0ec042cd7dccf552d7",
+  "versionCode": 112,
+  "versionName": "0.4.12",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.12/InOrbit.apk",
+  "sha256": "27ff0a876b247e96db0ed531f53a40a70cf0e995b9e47f7633fbacd657451955",
   "notes": [
-    "Oficina: monte sua nave do seu jeito, peça por peça",
-    "Recursos para coletar em todas as regiões do mapa",
-    "Três trajes de astronauta, com tempos de oxigênio diferentes",
-    "Sons novos: chuva, pradaria, pinheiros, agachar e coletar"
+    "Peças da nave com desenho novo",
+    "As asas agora encostam no corpo da nave",
+    "O bico pode ficar em cima do paraquedas"
   ]
 }
