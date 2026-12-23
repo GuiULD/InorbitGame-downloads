@@ -1,10 +1,14 @@
 {
-  "versionCode": 113,
-  "versionName": "0.4.13",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.13/InOrbit.apk",
-  "sha256": "48f541d95681fb8b2ca094b3b83dd7f565a16b1736e8b6a1987326d0ba57f0ca",
+  "versionCode": 115,
+  "versionName": "0.4.15",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.15/InOrbit.apk",
+  "sha256": "6e029af9230d5b6b34b85ee4cd51c9b00c7ab2a0d27b55880b565b0acb0162d2",
   "notes": [
-    "O personagem agora aparece vestido com o traje",
-    "Os três trajes têm todas as animações: andar, correr, pular e agachar"
+    "Decole com a sua nave",
+    "Mapa com a linha do voo",
+    "Faça órbita e vá à Lua",
+    "Viaje a outros planetas",
+    "Ejete: a nave continua",
+    "Ar da nave e do traje"
   ]
 }
