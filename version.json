@@ -1,11 +1,10 @@
 {
-  "versionCode": 112,
-  "versionName": "0.4.12",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.12/InOrbit-Instalador.msi",
-  "sha256": "cdfbd8b1c7a993a2587ce8c59fbbd8b796a7c50afe96676418fee40d70e12afd",
+  "versionCode": 113,
+  "versionName": "0.4.13",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.13/InOrbit-Instalador.msi",
+  "sha256": "32892d3593402b968e506894d4e4d41d7abea88fc82dc36aa8e56e543632b856",
   "notes": [
-    "Peças da nave com desenho novo",
-    "As asas agora encostam no corpo da nave",
-    "O bico pode ficar em cima do paraquedas"
+    "O personagem agora aparece vestido com o traje",
+    "Os três trajes têm todas as animações: andar, correr, pular e agachar"
   ]
 }
