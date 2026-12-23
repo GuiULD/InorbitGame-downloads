@@ -1,10 +1,12 @@
 {
-  "versionCode": 109,
-  "versionName": "0.4.9",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.9/InOrbit-Instalador.msi",
-  "sha256": "2e7acf8da1f4bb992c6f994ee1d8b6603bb9b35ce14e41b8ce18346333717171",
+  "versionCode": 110,
+  "versionName": "0.4.10",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.4.10/InOrbit-Instalador.msi",
+  "sha256": "77eb6d1577b70cc3d768660dcd8305948daec380af5a1745b2dc07f199b08ef3",
   "notes": [
-    "Agora o personagem também anda agachado",
-    "Som novo no pulo"
+    "O dia agora vira noite, com entardecer, lua e estrelas",
+    "Chuva de dia e de noite, em qualquer região",
+    "Aurora boreal",
+    "A luz do mapa acompanha o céu"
   ]
 }
