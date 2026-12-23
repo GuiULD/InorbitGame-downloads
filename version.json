@@ -1,11 +1,11 @@
 {
-  "versionCode": 105,
-  "versionName": "0.3.5",
-  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.3.5/InOrbit-Instalador.msi",
-  "sha256": "c6325a988ff502ebdd965becf808fab472194a3d0a8c76228e8114b419fc30ff",
+  "versionCode": 106,
+  "versionName": "0.3.6",
+  "url": "https://github.com/GuiULD/InorbitGame-downloads/releases/download/v0.3.6/InOrbit-Instalador.msi",
+  "sha256": "8d731318089a88bd3cfb1cd077012b76ab3e69a3679be79ad2c28e0de60be8e3",
   "notes": [
-    "Iniciar abre a aba de jogar",
-    "Carregar mostra seus saves",
-    "Novo play começa um jogo do zero"
+    "Músicas e efeitos sonoros",
+    "Botão COM SOM ou SEM SOM (tecla M)",
+    "Excluir saves pela lixeira ao lado"
   ]
 }
